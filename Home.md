@@ -23,6 +23,14 @@ void main() {
 
     strcpy(buffer,large_string); 
     }
+
+==========================================================
+[aleph1]$ gcc -o overflow1 overflow1.c 
+[aleph1]$ ./overflow1
+$ exit // successfully spawn a shell
+exit
+[aleph1]$
+==========================================================
 ```
 ## [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/First-Exploit-General-Explanation)
 ## Q&A
