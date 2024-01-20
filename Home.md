@@ -61,7 +61,7 @@ Ideally, yes, the length of the shellcode should be smaller than the length of t
 
 4. **Avoid Crashes and Detection**: A shorter shellcode reduces the risk of crashing the program or the operating system and might help in avoiding detection by security mechanisms.
 
-### Practical Considerations:
+### Practical Considerations
 
 - **Buffer Size Limitation**: In real-world scenarios, the buffer size you are exploiting is often fixed and can be relatively small, so efficiency in shellcode design is crucial.
 
