@@ -24,7 +24,7 @@ void main() {
     strcpy(buffer,large_string); 
     }
 ```
-## [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/first-exploit-general-explanation)
+## [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/First-Exploit-General-Explanation)
 ## Q&A
 ### Why we need duplicating the buffer's address in `large_string`?
 
