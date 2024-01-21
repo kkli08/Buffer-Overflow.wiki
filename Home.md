@@ -127,6 +127,7 @@ $
 ```
 ### [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/II-Exploit-General-Explanation)
 ### [Q & A](https://github.com/kkli08/Buffer-Overflow/wiki/II-Exploit-Q-&-A)
+### [Environment Variable](https://github.com/kkli08/Buffer-Overflow/wiki/Environment-Variable)
 
 # III Exploit (NOP)
 As we can see II Exploit is not an efficient process. Trying to guess the offset even while knowing where the beginning of the stack lives is nearly impossible. We would need at best a hundred tries, and at worst a couple of thousand. The problem is we need to guess *exactly* where the address of our code will start. If we are off by one byte more or less we will just get a segmentation violation or a invalid instruction. 
@@ -230,6 +231,8 @@ bash$
 ==========================================================
 ```
 Less than a dozen tries and we found the magic numbers. If xterm were installed suid root this would now be a root shell.
+### [Environment Variable](https://github.com/kkli08/Buffer-Overflow/wiki/Environment-Variable)
+
 # IV Exploit
 # Reference
 Smashing The Stack For Fun And Profit - Aleph One
