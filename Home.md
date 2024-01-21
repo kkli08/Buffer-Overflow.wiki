@@ -225,3 +225,5 @@ bash$
 ```
 Less than a dozen tries and we found the magic numbers. If xterm were installed suid root this would now be a root shell.
 # IV Exploit
+# Reference
+Smashing The Stack For Fun And Profit - Aleph One
