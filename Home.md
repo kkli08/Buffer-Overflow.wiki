@@ -122,7 +122,10 @@ $
 
 ==========================================================
 ```
-As we can see this is not an efficient process. Trying to guess the offset even while knowing where the beginning of the stack lives is nearly impossible. We would need at best a hundred tries, and at worst a couple of thousand. The problem is we need to guess *exactly* where the address of our code will start. If we are off by one byte more or less we will just get a segmentation violation or a invalid instruction. 
+### [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/II-Exploit-General-Explanation)
+
+# III Exploit (NOP)
+As we can see II Exploit is not an efficient process. Trying to guess the offset even while knowing where the beginning of the stack lives is nearly impossible. We would need at best a hundred tries, and at worst a couple of thousand. The problem is we need to guess *exactly* where the address of our code will start. If we are off by one byte more or less we will just get a segmentation violation or a invalid instruction. 
 
 One way to increase our chances is to pad the front of our overflow buffer with NOP instructions. Almost all processors have a NOP instruction that performs a null operation. It is usually used to delay execution for purposes of timing. We will take advantage of it and fill half of our overflow buffer with them. We will place our shellcode at the center, and then follow it with the return addresses. 
 
@@ -130,7 +133,6 @@ If we are lucky and the return address points anywhere in the string of NOPs, th
 
 ![](https://github.com/kkli08/Buffer-Overflow/assets/77185597/522160be-d346-4431-80ca-9dc14f02e591)
 
-# III Exploit (NOP)
 ```c
 // vulnerable.c
 void main(int argc, char *argv[]) {
