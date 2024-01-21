@@ -1,4 +1,4 @@
-#### The command `./vulnerable $EGG` actually means running the `vulnerable` program with the contents of the `EGG` environment variable passed as an argument. It's important to differentiate between environment variables and command-line arguments:
+The command `./vulnerable $EGG` actually means running the `vulnerable` program with the contents of the `EGG` environment variable passed as an argument. It's important to differentiate between environment variables and command-line arguments:
 
 1. **Environment Variable (`EGG`)**: 
    - In `exploit2.c`, the `EGG` environment variable is created and set to contain the exploit payload. This environment variable exists within the environment of the process running the `exploit2.c` program and any child processes spawned from it, including the new bash shell started by `system("/bin/bash");`.
