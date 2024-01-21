@@ -80,6 +80,7 @@ void main(int argc, char *argv[]) {
     for (i = 0; i < bsize; i+=4)
         *(addr_ptr++) = addr;
 
+    // This is done to move the pointer past the last address written into the buffer. (I assume)
     ptr += 4;
 
     for (i = 0; i < strlen(shellcode); i++)
@@ -125,6 +126,7 @@ $
 ==========================================================
 ```
 ### [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/II-Exploit-General-Explanation)
+### [Q & A](https://github.com/kkli08/Buffer-Overflow/wiki/II-Exploit-Q-&-A)
 
 # III Exploit (NOP)
 As we can see II Exploit is not an efficient process. Trying to guess the offset even while knowing where the beginning of the stack lives is nearly impossible. We would need at best a hundred tries, and at worst a couple of thousand. The problem is we need to guess *exactly* where the address of our code will start. If we are off by one byte more or less we will just get a segmentation violation or a invalid instruction. 
