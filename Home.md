@@ -132,7 +132,7 @@ $
 # III Exploit (NOP)
 As we can see II Exploit is not an efficient process. Trying to guess the offset even while knowing where the beginning of the stack lives is nearly impossible. We would need at best a hundred tries, and at worst a couple of thousand. The problem is we need to guess *exactly* where the address of our code will start. If we are off by one byte more or less we will just get a segmentation violation or a invalid instruction. 
 
-One way to increase our chances is to pad the front of our overflow buffer with NOP instructions. Almost all processors have a NOP instruction that performs a null operation. It is usually used to delay execution for purposes of timing. We will take advantage of it and fill half of our overflow buffer with them. We will place our shellcode at the center, and then follow it with the return addresses. 
+One way to increase our chances is to pad the front of our overflow buffer with [NOP instructions](https://www.youtube.com/watch?v=MSW_GP-lcKA). Almost all processors have a NOP instruction that performs a null operation. It is usually used to delay execution for purposes of timing. We will take advantage of it and fill half of our overflow buffer with them. We will place our shellcode at the center, and then follow it with the return addresses. 
 
 If we are lucky and the return address points anywhere in the string of NOPs, they will just get executed until they reach our code. In the Intel architecture the NOP instruction is one byte long and it translates to 0x90 in machine code. Assuming the stack starts at address 0xFF, that S stands for shell code, and that N stands for a NOP instruction the new stack would look like this:
 
@@ -186,7 +186,9 @@ void main(int argc, char *argv[]) {
 
     ptr = buff + ((bsize/2) - (strlen(shellcode)/2)); 
     for (i = 0; i < strlen(shellcode); i++)
-        *(ptr++) = shellcode[i]; buff[bsize - 1] = '\0';
+        *(ptr++) = shellcode[i]; 
+
+    buff[bsize - 1] = '\0';
 
     memcpy(buff,"EGG=",4); 
     putenv(buff); 
