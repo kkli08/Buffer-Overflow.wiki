@@ -336,5 +336,8 @@ $
 ```
 It has certainly increased our odds. Depending on how much environment data the exploit program has compared with the program you are trying to exploit the guessed address may be too low or too high. Experiment both with positive and negative offsets.
 
+### [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/IV-Exploit-General-Explanation)
+### [Q & A](https://github.com/kkli08/Buffer-Overflow/wiki/IV-Exploit-Q-&-A)
+
 # Reference
 Smashing The Stack For Fun And Profit - Aleph One
