@@ -233,6 +233,7 @@ bash$
 ==========================================================
 ```
 Less than a dozen tries and we found the magic numbers. If xterm were installed suid root this would now be a root shell.
+### [General Explanation](https://github.com/kkli08/Buffer-Overflow/wiki/III-Exploit-General-Explanation)
 ### [Environment Variable](https://github.com/kkli08/Buffer-Overflow/wiki/Environment-Variable)
 
 # IV Exploit
