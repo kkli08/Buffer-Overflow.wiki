@@ -1,5 +1,13 @@
 # Welcome to My Buffer Overflow Blog!
 
+```c
+run $(python3 -c "print('\x41'*120 + '\x42'*4 + '\x43'*4)")
+```
+
+```c
+x/200wx $sp - 200
+```
+
 # I Exploit
 ```c
 // overflow1.c
