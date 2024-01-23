@@ -5,7 +5,7 @@ run $(python3 -c "print('\x41'*120 + '\x42'*4 + '\x43'*4)")
 ```
 
 ```c
-x/200wx $sp - 200
+x/300wx $sp - 300
 ```
 
 # I Exploit
