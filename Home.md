@@ -477,7 +477,7 @@ void usage(void) {
 }
 ```
 # Reference
-Smashing The Stack For Fun And Profit - Aleph One
+[Smashing The Stack For Fun And Profit - Aleph One](https://insecure.org/stf/smashstack.html)
 
 [Buffer Overflows for Dummies - Josef Neliflen](https://github.com/kkli08/Buffer-Overflow/blob/main/481.pdf)
 ## Some resource might help
