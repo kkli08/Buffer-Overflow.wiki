@@ -1,13 +1,5 @@
 # Welcome to My Buffer Overflow Blog!
 
-```c
-run $(python3 -c "print('\x41'*120 + '\x42'*4 + '\x43'*4)")
-```
-
-```c
-x/300wx $sp - 300
-```
-
 # I Exploit
 ```c
 // overflow1.c
@@ -486,4 +478,21 @@ void usage(void) {
 ```
 # Reference
 Smashing The Stack For Fun And Profit - Aleph One
+## Some resource might help
+### 1
+* [Buffer Overflow 101](https://www.youtube.com/watch?v=_D8eLCmlrS8)
+* [University of Nottingham - Running a Buffer Overflow Attack](https://www.youtube.com/watch?v=1S0aBV-Waeo&t=793s)
+* [My blog](https://www.damianli.com/blog)
+### 2
 
+### 3
+
+### 4
+
+## GDB
+```c
+run $(python3 -c "print('\x41'*120 + '\x42'*4 + '\x43'*4)")
+```
+```c
+x/300wx $sp - 300
+```
