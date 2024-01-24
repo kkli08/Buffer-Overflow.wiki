@@ -484,7 +484,7 @@ Smashing The Stack For Fun And Profit - Aleph One
 * [University of Nottingham - Running a Buffer Overflow Attack](https://www.youtube.com/watch?v=1S0aBV-Waeo&t=793s)
 * [My blog](https://www.damianli.com/blog)
 ### 2
-
+* [off-by-one buffer overflow explanation](https://nixhacker.com/exploiting-off-by-one-buffer-overflow/)
 ### 3
 
 ### 4
