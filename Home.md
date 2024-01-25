@@ -489,7 +489,7 @@ void usage(void) {
 * [off-by-one buffer overflow explanation](https://nixhacker.com/exploiting-off-by-one-buffer-overflow/)
 * [Exploitation Example](https://www.exploit-db.com/docs/english/28478-linux-off-by-one-vulnerabilities.pdf)
 * [OWASP Buffer Overflow via Environment Variables](https://owasp.org/www-community/attacks/Buffer_Overflow_via_Environment_Variables)
-* [using register operations in the shellcode to generate zeros as register content](http://www.linuxfocus.org/English/March2001/article183.shtml)
+* [The Null Byte Problem](http://www.linuxfocus.org/English/March2001/article183.shtml)
 ### 3
 
 ### 4
